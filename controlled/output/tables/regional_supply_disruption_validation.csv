@@ -1,0 +1,11 @@
+check,passed_runs,total_runs,share_passed,all_runs_passed
+exact_pre_intervention_match_to_local_high_persistence,20,20,1.0,True
+same_industry_demand_identical_to_counterfactual_all_windows,20,20,1.0,True
+industry_based_share_identical_to_counterfactual_all_windows,20,20,1.0,True
+country_based_share_higher_than_counterfactual_all_post_windows,20,20,1.0,True
+disrupted_country_supply_zero_all_post_windows,20,20,1.0,True
+disrupted_country_buyers_source_aglobal_all_post_windows,20,20,1.0,True
+country_based_ranked_first_pre_disruption,20,20,1.0,True
+industry_based_ranked_first_immediate_post_disruption,20,20,1.0,True
+industry_based_ranked_first_all_post_disruption_windows,20,20,1.0,True
+partitioning_scheme_ranking_changed_pre_to_immediate,20,20,1.0,True

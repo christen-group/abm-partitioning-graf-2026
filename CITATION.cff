@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Dependency-based framework for assessing the partitionability of dynamic agent-based economic models"
+message: "If you use this software or dataset, please cite both the article and the archived repository."
+type: software
+authors:
+  - given-names: Claudia
+    family-names: Graf
+    affiliation: "Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland"
+  - given-names: Patrik
+    family-names: Christen
+    orcid: "https://orcid.org/0000-0001-8854-0682"
+    affiliation: "Institute for Information Systems, FHNW / Institute for New Economic Thinking at the Oxford Martin School, University of Oxford"
+repository-code: "https://github.com"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - agent-based modeling
+  - computational economics
+  - graph partitioning
+  - parallel and distributed simulation
+  - INET Oxford macromodel
