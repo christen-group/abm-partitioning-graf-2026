@@ -1,5 +1,5 @@
 # Dependency-Based Framework for Assessing the Partitionability of Dynamic Agent-Based Economic Models
-[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25292489)
+[![DOI](https://zenodo.org/badge/github/1499170789.svg)](https://doi.org/10.5281/zenodo.25292488)
 
 Simulation code, evaluation scripts, and reproducible output tables and figures accompanying:
 
