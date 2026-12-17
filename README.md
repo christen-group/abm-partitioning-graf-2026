@@ -4,7 +4,7 @@
 Simulation code, evaluation scripts, and reproducible output tables and figures accompanying:
 
 > **Dependency-based framework for assessing the partitionability of dynamic agent-based economic models**  
-> Claudia Graf and Patrik Christen (2026)
+> Claudia Graf and Patrik Christen (2026). arXiv:[2612.26621](https://arxiv.org/abs/2612.26621) [cs.DC]
 
 This repository is also the software and data companion to Claudia Graf's bachelor's thesis, *Partitionability of Agent-Based Economic Models: A Structural Analysis of Dynamic and Stochastic Interaction Patterns* (FHNW University of Applied Sciences and Arts Northwestern Switzerland, 2026).
 
@@ -28,6 +28,7 @@ This repository provides two modular Python packages implementing the dependency
 ```text
 abm-partitioning-graf-2026/
 ├── CITATION.cff                                   # Structured citation metadata for Zenodo DOI
+├── CHANGELOG.md                                   # Release history
 ├── LICENSE                                        # MIT License
 ├── README.md                                      # Documentation and reproduction guide
 ├── .gitignore                                     # Excludes bytecode and large binary pickle caches
@@ -44,6 +45,7 @@ abm-partitioning-graf-2026/
 │   ├── figures.py                                 # Matplotlib figure generation routines
 │   ├── outputs.py                                 # Output directory and artifact orchestration
 │   ├── run.py                                     # Entry point to reproduce all controlled experiments
+│   ├── supplier_turnover.py                       # Supplier-relation turnover analysis (added in v1.1.0)
 │   └── output/
 │       ├── figures/
 │       │   ├── average_cross_partition_share.png                  # Manuscript Figure 2
@@ -57,7 +59,8 @@ abm-partitioning-graf-2026/
 │           ├── regional_supply_disruption_robustness.csv
 │           ├── regional_supply_disruption_validation.csv
 │           ├── scenario_checks_summary.csv
-│           └── scenario_configurations.csv
+│           ├── scenario_configurations.csv
+│           └── supplier_turnover_summary.csv          # Supplier-relation turnover (manuscript v2)
 └── oxford_inet/                                   # INET Oxford macromodel assessment
     ├── __init__.py
     ├── config.py                                  # Country, industry, seed, and horizon settings
@@ -101,6 +104,14 @@ python -m controlled.run
 ```
 
 This executes all 2 × 2 scenarios and the paired regional supply-disruption intervention across 20 seeds (2,000 timesteps each) and writes all summary CSVs and PNG figures into `controlled/output/`.
+
+### 2a. Supplier-Relation Turnover (added in v1.1.0)
+
+```bash
+python -m controlled.supplier_turnover
+```
+
+Re-runs the four controlled scenarios and the paired disruption scenario with the published seeds and writes `controlled/output/tables/supplier_turnover_summary.csv` (per-timestep supplier-relation retention, eligibility, turnover, and retained-edge share; seed-level mean and standard deviation). This reproduces the supplier-relation turnover table of the manuscript (arXiv:2612.26621v2). The simulation code is unchanged from v1.0.0.
 
 ### 3. INET Oxford Macromodel Assessment (`oxford_inet/`)
 To re-run the INET Oxford macromodel simulations from scratch, clone the upstream [INET Oxford macromodel](https://github.com/INET-Complexity/macro-main) (`Commit 153064776488a621a067c717066078a432c6d3cb`, 23 April 2026) and install it into your environment (`pip install -e /path/to/macro-main`), then run from this repository root:
@@ -241,7 +252,8 @@ thesis_partitioning/controlled/output/
 │   ├── regional_supply_disruption_robustness.csv
 │   ├── regional_supply_disruption_mechanism_summary.csv
 │   ├── regional_supply_disruption_counterfactual.csv
-│   └── regional_supply_disruption_validation.csv
+│   ├── regional_supply_disruption_validation.csv
+│   └── supplier_turnover_summary.csv
 └── figures/
     ├── average_cross_partition_share.png
     └── regional_supply_disruption_time_series.png
@@ -333,7 +345,8 @@ The main files in each application have the following roles:
 - `summaries.py` and `tables.py`: result aggregation and table creation;
 - `figures.py`: figure creation;
 - `outputs.py`: output-folder and file handling;
-- `run.py`: module entry point.
+- `run.py`: module entry point;
+- `controlled/supplier_turnover.py`: supplier-relation turnover analysis (v1.1.0).
 
 ## Scope and interpretation
 

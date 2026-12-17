@@ -10,13 +10,28 @@ authors:
     family-names: Christen
     orcid: "https://orcid.org/0000-0001-8854-0682"
     affiliation: "Institute for Information Systems, FHNW / Institute for New Economic Thinking at the Oxford Martin School, University of Oxford"
-repository-code: "https://github.com"
+repository-code: "https://github.com/christen-group/abm-partitioning-graf-2026"
+doi: 10.5281/zenodo.25292488
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-16"
+version: "1.1.0"
+date-released: "2026-12-17"
 keywords:
   - agent-based modeling
   - computational economics
   - graph partitioning
   - parallel and distributed simulation
   - INET Oxford macromodel
+preferred-citation:
+  type: article
+  title: "Dependency-based framework for assessing the partitionability of dynamic agent-based economic models"
+  authors:
+    - given-names: Claudia
+      family-names: Graf
+    - given-names: Patrik
+      family-names: Christen
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.26621"
+  url: "https://arxiv.org/abs/2612.26621"
